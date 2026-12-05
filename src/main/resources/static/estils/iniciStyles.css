@@ -1,0 +1,35 @@
+.fondo-cine {
+    position: fixed;
+    inset: 16px;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 24px;
+    overflow: hidden;
+    background: url("../image/peliculas.jpg") center / cover no-repeat;
+    filter: brightness(0.6) contrast(1.08) saturate(0.85);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6);
+}
+
+.fondo-cine::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(
+            circle at center,
+            rgba(0, 0, 0, 0.15) 35%,
+            rgba(5, 5, 10, 0.88) 100%
+    );
+}
+
+
+.panel-contenido {
+    position: relative;
+    background-color: rgba(20, 20, 28, 0.88);
+    color: #ffffff;
+    border: 2.5px solid rgba(255, 255, 255, 0.24);
+    border-radius: 18px;
+    box-shadow:
+            0 12px 32px rgba(0, 0, 0, 0.6),
+            inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
